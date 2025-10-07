@@ -1,0 +1,202 @@
+/* Estilos Globais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #000; /* Fundo Preto */
+    color: #fff; /* Texto Principal Branco */
+    overflow-x: hidden; 
+}
+
+/* * Container Principal e Vídeo de Fundo
+ */
+.login-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; 
+}
+
+.background-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    z-index: 1; 
+    object-fit: cover; 
+    filter: brightness(0.4); /* Escurece o vídeo (mais escuro que antes) */
+}
+
+/* * Caixa de Login (O Foco Central)
+ */
+.login-box {
+    position: relative;
+    z-index: 2; 
+    background: rgba(10, 10, 10, 0.95); /* Fundo muito escuro, quase opaco */
+    padding: 40px 30px;
+    border-radius: 8px; /* Bordas levemente suavizadas */
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0.6); /* Sombra Neon Vermelha */
+    text-align: center;
+    width: 90%; 
+    max-width: 380px; /* Levemente mais estreito para focar mais */
+    backdrop-filter: blur(3px); /* Desfoque sutil no fundo */
+    border: 1px solid #ff0000; /* Borda Vermelha */
+}
+
+.login-title {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+    text-shadow: 0 0 7px #ff0000; /* Brilho no título */
+    color: #fff;
+}
+
+.red-text {
+    color: #ff0000; /* Cor Vermelha Pura */
+    text-shadow: 0 0 8px #ff0000;
+}
+
+/* * Logo
+ */
+.logo-area {
+    margin-bottom: 15px;
+}
+
+.logo {
+    max-width: 140px;
+    height: auto;
+    /* Adiciona um filtro de cor se a logo original for colorida */
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.8)); 
+}
+
+/* * Formulário e Campos de Input
+ */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.input-group {
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #fff; /* Label Branca */
+}
+
+.input-group input[type="text"],
+.input-group input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #000; /* Fundo do Input Preto */
+    border: 1px solid #ff0000; /* Borda Vermelha */
+    border-radius: 4px;
+    color: #fff;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #fff; /* Borda Branca no Foco */
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.8); /* Brilho forte no foco */
+}
+
+/* * Link "Esqueci a minha senha"
+ */
+.forgot-password {
+    display: block;
+    text-align: right;
+    margin-top: 5px;
+    font-size: 0.85rem;
+    color: #ff0000; /* Vermelho */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.forgot-password:hover {
+    color: #fff; /* Branco no hover */
+    text-decoration: underline;
+}
+
+/* * Botão de Login
+ */
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #ff0000; /* Fundo Vermelho Impactante */
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.1s;
+    box-shadow: 0 0 12px rgba(255, 0, 0, 0.7); /* Sombra forte no botão */
+}
+
+.login-btn:hover {
+    background-color: #cc0000; /* Vermelho mais escuro no hover */
+    box-shadow: 0 0 20px rgba(255, 0, 0, 1); /* Brilho mais intenso */
+}
+
+.login-btn:active {
+    transform: scale(0.98);
+}
+
+/* * Mensagem de Status (Erros/Sucesso)
+ */
+.message-status {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #ff0000; /* Cor de erro em vermelho */
+    font-weight: 600;
+}
+
+/* * MEDIA QUERIES (Responsividade)
+ */
+@media (min-width: 500px) {
+    .login-box {
+        padding: 50px 40px; /* Mais padding em telas maiores */
+        max-width: 420px;
+    }
+
+    .login-title {
+        font-size: 2rem; 
+    }
+}
+
+/* Ajuste para telas muito pequenas, como celulares em modo paisagem */
+@media (max-height: 450px) and (orientation: landscape) {
+    .login-box {
+        padding: 20px;
+        max-width: 320px;
+        height: auto;
+    }
+    .login-title {
+        font-size: 1.4rem;
+        margin-bottom: 5px;
+    }
+    .logo {
+        max-width: 90px;
+    }
+    .login-btn {
+        padding: 10px;
+    }
+}

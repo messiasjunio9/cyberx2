@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar - CyberX</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="login-container">
+        <video autoplay loop muted playsinline class="background-video">
+            <source src="PinDown.io_@ANDRESSAN956_1758652971.mp4" type="video/mp4">
+            Seu navegador não suporta a tag de vídeo.
+        </video>
+        <div class="login-box">
+            <h1 class="login-title">Entre ao mundo <span class="red-text"></span></h1>
+            <div class="logo-area">
+                <img src="Captura_de_tela_2025-09-11_165417-removebg-preview (1).png" alt="Logo CyberX" class="logo">
+            </div>
+            <br>
+            <form id="loginForm" action="#" method="POST" class="login-form">
+                <div class="input-group">
+                    <label for="username">Usuário:</label>
+                    <input type="text" id="username" name="username" placeholder="cyber.username" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Senha:</label>
+                    <input type="password" id="password" name="password" placeholder="@Senha123" required > <br> <br>
+                    <a href="#" class="forgot-password">Esqueci a minha senha</a>
+                </div>
+                
+                 
+                <button type="submit" class="login-btn">
+                    Login
+                </button>
+
+                <p id="errorMessage" class="message-status"></p>
+            </form>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>
+
